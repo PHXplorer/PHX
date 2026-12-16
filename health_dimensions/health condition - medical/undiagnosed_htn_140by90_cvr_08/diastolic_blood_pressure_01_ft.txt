@@ -1,0 +1,5 @@
+﻿diastolic_blood_pressure_01	8462-4	Diastolic blood pressure	3012888	LOINC	Measurement
+diastolic_blood_pressure_01	271650006	Diastolic blood pressure	4154790	SNOMED	Measurement
+diastolic_blood_pressure_01	407557002	Lying diastolic blood pressure	4236281	SNOMED	Measurement
+diastolic_blood_pressure_01	407555005	Sitting diastolic blood pressure	4248524	SNOMED	Measurement
+diastolic_blood_pressure_01	400975005	Standing diastolic blood pressure	4268883	SNOMED	Measurement

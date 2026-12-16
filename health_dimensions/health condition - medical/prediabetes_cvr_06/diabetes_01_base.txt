@@ -1,0 +1,369 @@
+code_set	concept_code	concept_name	vocabulary_id	domain_id
+diabetes_01_base	421326000	Disorder of nervous system due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	421365002	Peripheral circulatory disorder due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	421437000	Hypoglycemic coma due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	421468001	Disorder of nervous system due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	421779007	Exudative maculopathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	421847006	Ketoacidotic coma due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	421893009	Renal disorder due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	422034002	Retinopathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	422099009	Disorder of eye due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	422166005	Peripheral circulatory disorder due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	427027005	Lumbosacral radiculoplexus neuropathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	427571000	Lumbosacral radiculoplexus neuropathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	428007007	Erectile dysfunction due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	44054006	Diabetes mellitus type 2 (disorder)	SNOMED	Condition
+diabetes_01_base	46635009	Diabetes mellitus type 1 (disorder)	SNOMED	Condition
+diabetes_01_base	60951000119105	Blindness due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	609562003	Maturity onset diabetes of the young, type 1 (disorder)	SNOMED	Condition
+diabetes_01_base	609564002	Pre-existing type 1 diabetes mellitus in pregnancy (disorder)	SNOMED	Condition
+diabetes_01_base	609566000	Pregnancy and type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	609567009	Pre-existing type 2 diabetes mellitus in pregnancy (disorder)	SNOMED	Condition
+diabetes_01_base	60961000119107	Nonproliferative diabetic retinopathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	60971000119101	Proliferative retinopathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	60991000119100	Blindness due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	691000119103	Erectile dysfunction due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	712882000	Autonomic neuropathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	712883005	Autonomic neuropathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	713702000	Gastroparesis due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	713703005	Gastroparesis due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	713705003	Polyneuropathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	713706002	Polyneuropathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	71441000119104	Nephrotic syndrome due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	71721000119101	Nephrotic syndrome due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	71791000119104	Peripheral neuropathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	719216001	Hypoglycemic coma due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	739681000	Disorder of eye due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	770098001	Cranial nerve palsy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	81531005	Diabetes mellitus type 2 in obese (disorder)	SNOMED	Condition
+diabetes_01_base	82541000119100	Traction detachment of retina due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	82551000119103	Rubeosis iridis due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	82571000119107	Traction detachment of retina due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	82581000119105	Rubeosis iridis due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	87921000119104	Cranial nerve palsy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	97331000119101	Macular edema and retinopathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	9859006	Acanthosis nigricans due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	E10.10	Type 1 diabetes mellitus with ketoacidosis without coma	ICD10CM	Condition
+diabetes_01_base	E10.11	Type 1 diabetes mellitus with ketoacidosis with coma	ICD10CM	Condition
+diabetes_01_base	E10.21	Type 1 diabetes mellitus with diabetic nephropathy	ICD10CM	Condition
+diabetes_01_base	E10.22	Type 1 diabetes mellitus with diabetic chronic kidney disease	ICD10CM	Condition
+diabetes_01_base	E10.29	Type 1 diabetes mellitus with other diabetic kidney complication	ICD10CM	Condition
+diabetes_01_base	E10.311	Type 1 diabetes mellitus with unspecified diabetic retinopathy with macular edema	ICD10CM	Condition
+diabetes_01_base	E10.319	Type 1 diabetes mellitus with unspecified diabetic retinopathy without macular edema	ICD10CM	Condition
+diabetes_01_base	E10.3211	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3212	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3213	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3219	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3291	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3292	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3293	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3299	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3311	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3312	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3313	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3319	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3391	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3392	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3393	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3399	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3411	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3412	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3413	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3419	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3491	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3492	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3493	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3499	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3511	Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3512	Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3513	Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3519	Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3521	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3522	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye	ICD10CM	Condition
+diabetes_01_base	102781000119107	Sensory neuropathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	104941000119109	Ischemia of retina due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	104961000119108	Ischemia of retina due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	109171000119104	Retinal edema due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	110181000119105	Peripheral sensory neuropathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	138881000119106	Mild nonproliferative retinopathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	138891000119109	Moderate nonproliferative retinopathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	138901000119108	Severe nonproliferative retinopathy due to diabetes mellitus type 1 (disorder)	SNOMED	Condition
+diabetes_01_base	138911000119106	Mild nonproliferative retinopathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	138921000119104	Moderate nonproliferative retinopathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	138941000119105	Severe nonproliferative retinopathy due to diabetes mellitus type 2 (disorder)	SNOMED	Condition
+diabetes_01_base	1481000119100	Diabetes mellitus type 2 without retinopathy (disorder)	SNOMED	Condition
+diabetes_01_base	1501000119109	Proliferative retinopathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	1511000119107	Peripheral neuropathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	1551000119108	Nonproliferative retinopathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	190330002	Hyperosmolar coma due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	190331003	Hyperosmolar coma due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	190368000	Type I diabetes mellitus with ulcer (disorder)	SNOMED	Condition
+diabetes_01_base	190372001	Type I diabetes mellitus maturity onset (disorder)	SNOMED	Condition
+diabetes_01_base	190389009	Type II diabetes mellitus with ulcer (disorder)	SNOMED	Condition
+diabetes_01_base	199229001	Pre-existing type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	199230006	Pre-existing type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	23045005	Insulin dependent diabetes mellitus type IA (disorder)	SNOMED	Condition
+diabetes_01_base	237599002	Insulin treated type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	237604008	Maturity onset diabetes of the young, type 2 (disorder)	SNOMED	Condition
+diabetes_01_base	28032008	Insulin dependent diabetes mellitus type IB (disorder)	SNOMED	Condition
+diabetes_01_base	28331000119107	Retinal edema due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	31211000119101	Peripheral angiopathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	31321000119102	Diabetes mellitus type 1 without retinopathy (disorder)	SNOMED	Condition
+diabetes_01_base	313436004	Type II diabetes mellitus without complication (disorder)	SNOMED	Condition
+diabetes_01_base	314893005	Arthropathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	314902007	Peripheral angiopathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	314903002	Arthropathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	359642000	Diabetes mellitus type 2 in nonobese (disorder)	SNOMED	Condition
+diabetes_01_base	368101000119109	Periodontal disease co-occurrent and due to diabetes mellitus type 2 (disorder)	SNOMED	Condition
+diabetes_01_base	368521000119107	Disorder of nerve co-occurrent and due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	368581000119106	Neuropathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	41911000119107	Glaucoma due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	420279001	Renal disorder due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	420436000	Mononeuropathy due to type 2 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	420486006	Exudative maculopathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	420789003	Retinopathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	420918009	Mononeuropathy due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	421075007	Ketoacidotic coma due to type 1 diabetes mellitus (disorder)	SNOMED	Condition
+diabetes_01_base	E11.3211	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3212	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3213	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3219	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3291	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3292	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3293	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3299	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3311	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3312	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3313	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3319	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3391	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3392	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3393	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3399	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3411	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3412	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3413	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3419	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3491	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3492	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3493	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3499	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3511	Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3512	Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3513	Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3519	Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3521	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3522	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3523	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3529	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3531	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3532	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3533	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3539	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3541	Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3542	Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3543	Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3549	Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3551	Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3552	Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3553	Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.3559	Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.3591	Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E11.3592	Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E11.3593	Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3312	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3313	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3319	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3391	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3392	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3393	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3399	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3411	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3412	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3413	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3419	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3491	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3492	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3493	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3499	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3511	Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3512	Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3513	Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3519	Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3521	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3522	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3523	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3529	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3531	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3532	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3533	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3539	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3541	Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3542	Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3543	Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3549	Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3551	Other specified diabetes mellitus with stable proliferative diabetic retinopathy, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3552	Other specified diabetes mellitus with stable proliferative diabetic retinopathy, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3553	Other specified diabetes mellitus with stable proliferative diabetic retinopathy, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3559	Other specified diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3591	Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3592	Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3593	Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3599	Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.36	Other specified diabetes mellitus with diabetic cataract	ICD10CM	Condition
+diabetes_01_base	E13.37X1	Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, right eye	ICD10CM	Condition
+diabetes_01_base	E13.37X2	Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, left eye	ICD10CM	Condition
+diabetes_01_base	E13.37X3	Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.37X9	Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.39	Other specified diabetes mellitus with other diabetic ophthalmic complication	ICD10CM	Condition
+diabetes_01_base	E13.40	Other specified diabetes mellitus with diabetic neuropathy, unspecified	ICD10CM	Condition
+diabetes_01_base	O24.82	Other pre-existing diabetes mellitus in childbirth	ICD10CM	Condition
+diabetes_01_base	O24.83	Other pre-existing diabetes mellitus in the puerperium	ICD10CM	Condition
+diabetes_01_base	E13.41	Other specified diabetes mellitus with diabetic mononeuropathy	ICD10CM	Condition
+diabetes_01_base	E13.42	Other specified diabetes mellitus with diabetic polyneuropathy	ICD10CM	Condition
+diabetes_01_base	E13.43	Other specified diabetes mellitus with diabetic autonomic (poly)neuropathy	ICD10CM	Condition
+diabetes_01_base	E13.44	Other specified diabetes mellitus with diabetic amyotrophy	ICD10CM	Condition
+diabetes_01_base	E13.49	Other specified diabetes mellitus with other diabetic neurological complication	ICD10CM	Condition
+diabetes_01_base	E13.51	Other specified diabetes mellitus with diabetic peripheral angiopathy without gangrene	ICD10CM	Condition
+diabetes_01_base	E13.52	Other specified diabetes mellitus with diabetic peripheral angiopathy with gangrene	ICD10CM	Condition
+diabetes_01_base	E13.59	Other specified diabetes mellitus with other circulatory complications	ICD10CM	Condition
+diabetes_01_base	E13.610	Other specified diabetes mellitus with diabetic neuropathic arthropathy	ICD10CM	Condition
+diabetes_01_base	E13.618	Other specified diabetes mellitus with other diabetic arthropathy	ICD10CM	Condition
+diabetes_01_base	E13.620	Other specified diabetes mellitus with diabetic dermatitis	ICD10CM	Condition
+diabetes_01_base	E13.621	Other specified diabetes mellitus with foot ulcer	ICD10CM	Condition
+diabetes_01_base	E13.622	Other specified diabetes mellitus with other skin ulcer	ICD10CM	Condition
+diabetes_01_base	E13.628	Other specified diabetes mellitus with other skin complications	ICD10CM	Condition
+diabetes_01_base	E13.630	Other specified diabetes mellitus with periodontal disease	ICD10CM	Condition
+diabetes_01_base	E13.638	Other specified diabetes mellitus with other oral complications	ICD10CM	Condition
+diabetes_01_base	E13.641	Other specified diabetes mellitus with hypoglycemia with coma	ICD10CM	Condition
+diabetes_01_base	E13.649	Other specified diabetes mellitus with hypoglycemia without coma	ICD10CM	Condition
+diabetes_01_base	E13.65	Other specified diabetes mellitus with hyperglycemia	ICD10CM	Condition
+diabetes_01_base	E13.69	Other specified diabetes mellitus with other specified complication	ICD10CM	Condition
+diabetes_01_base	E13.8	Other specified diabetes mellitus with unspecified complications	ICD10CM	Condition
+diabetes_01_base	E13.9	Other specified diabetes mellitus without complications	ICD10CM	Condition
+diabetes_01_base	O24.011	Pre-existing type 1 diabetes mellitus, in pregnancy, first trimester	ICD10CM	Condition
+diabetes_01_base	O24.012	Pre-existing type 1 diabetes mellitus, in pregnancy, second trimester	ICD10CM	Condition
+diabetes_01_base	O24.013	Pre-existing type 1 diabetes mellitus, in pregnancy, third trimester	ICD10CM	Condition
+diabetes_01_base	O24.019	Pre-existing type 1 diabetes mellitus, in pregnancy, unspecified trimester	ICD10CM	Condition
+diabetes_01_base	O24.02	Pre-existing type 1 diabetes mellitus, in childbirth	ICD10CM	Condition
+diabetes_01_base	O24.03	Pre-existing type 1 diabetes mellitus, in the puerperium	ICD10CM	Condition
+diabetes_01_base	O24.111	Pre-existing type 2 diabetes mellitus, in pregnancy, first trimester	ICD10CM	Condition
+diabetes_01_base	O24.112	Pre-existing type 2 diabetes mellitus, in pregnancy, second trimester	ICD10CM	Condition
+diabetes_01_base	O24.113	Pre-existing type 2 diabetes mellitus, in pregnancy, third trimester	ICD10CM	Condition
+diabetes_01_base	O24.119	Pre-existing type 2 diabetes mellitus, in pregnancy, unspecified trimester	ICD10CM	Condition
+diabetes_01_base	O24.12	Pre-existing type 2 diabetes mellitus, in childbirth	ICD10CM	Condition
+diabetes_01_base	O24.13	Pre-existing type 2 diabetes mellitus, in the puerperium	ICD10CM	Condition
+diabetes_01_base	O24.311	Unspecified pre-existing diabetes mellitus in pregnancy, first trimester	ICD10CM	Condition
+diabetes_01_base	O24.312	Unspecified pre-existing diabetes mellitus in pregnancy, second trimester	ICD10CM	Condition
+diabetes_01_base	O24.313	Unspecified pre-existing diabetes mellitus in pregnancy, third trimester	ICD10CM	Condition
+diabetes_01_base	O24.319	Unspecified pre-existing diabetes mellitus in pregnancy, unspecified trimester	ICD10CM	Condition
+diabetes_01_base	O24.32	Unspecified pre-existing diabetes mellitus in childbirth	ICD10CM	Condition
+diabetes_01_base	O24.33	Unspecified pre-existing diabetes mellitus in the puerperium	ICD10CM	Condition
+diabetes_01_base	O24.811	Other pre-existing diabetes mellitus in pregnancy, first trimester	ICD10CM	Condition
+diabetes_01_base	O24.812	Other pre-existing diabetes mellitus in pregnancy, second trimester	ICD10CM	Condition
+diabetes_01_base	O24.813	Other pre-existing diabetes mellitus in pregnancy, third trimester	ICD10CM	Condition
+diabetes_01_base	O24.819	Other pre-existing diabetes mellitus in pregnancy, unspecified trimester	ICD10CM	Condition
+diabetes_01_base	E10.3523	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3529	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3531	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3532	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3533	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3539	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3541	Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3542	Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3543	Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3549	Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3551	Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3552	Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3553	Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3559	Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.3591	Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E10.3592	Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E10.3593	Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.3599	Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.36	Type 1 diabetes mellitus with diabetic cataract	ICD10CM	Condition
+diabetes_01_base	E10.37X1	Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye	ICD10CM	Condition
+diabetes_01_base	E10.37X2	Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye	ICD10CM	Condition
+diabetes_01_base	E10.37X3	Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral	ICD10CM	Condition
+diabetes_01_base	E10.37X9	Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E10.39	Type 1 diabetes mellitus with other diabetic ophthalmic complication	ICD10CM	Condition
+diabetes_01_base	E10.40	Type 1 diabetes mellitus with diabetic neuropathy, unspecified	ICD10CM	Condition
+diabetes_01_base	E10.41	Type 1 diabetes mellitus with diabetic mononeuropathy	ICD10CM	Condition
+diabetes_01_base	E10.42	Type 1 diabetes mellitus with diabetic polyneuropathy	ICD10CM	Condition
+diabetes_01_base	E10.43	Type 1 diabetes mellitus with diabetic autonomic (poly)neuropathy	ICD10CM	Condition
+diabetes_01_base	E10.44	Type 1 diabetes mellitus with diabetic amyotrophy	ICD10CM	Condition
+diabetes_01_base	E10.49	Type 1 diabetes mellitus with other diabetic neurological complication	ICD10CM	Condition
+diabetes_01_base	E10.51	Type 1 diabetes mellitus with diabetic peripheral angiopathy without gangrene	ICD10CM	Condition
+diabetes_01_base	E10.52	Type 1 diabetes mellitus with diabetic peripheral angiopathy with gangrene	ICD10CM	Condition
+diabetes_01_base	E10.59	Type 1 diabetes mellitus with other circulatory complications	ICD10CM	Condition
+diabetes_01_base	E10.610	Type 1 diabetes mellitus with diabetic neuropathic arthropathy	ICD10CM	Condition
+diabetes_01_base	E10.618	Type 1 diabetes mellitus with other diabetic arthropathy	ICD10CM	Condition
+diabetes_01_base	E10.620	Type 1 diabetes mellitus with diabetic dermatitis	ICD10CM	Condition
+diabetes_01_base	E10.621	Type 1 diabetes mellitus with foot ulcer	ICD10CM	Condition
+diabetes_01_base	E10.622	Type 1 diabetes mellitus with other skin ulcer	ICD10CM	Condition
+diabetes_01_base	E10.628	Type 1 diabetes mellitus with other skin complications	ICD10CM	Condition
+diabetes_01_base	E10.630	Type 1 diabetes mellitus with periodontal disease	ICD10CM	Condition
+diabetes_01_base	E10.638	Type 1 diabetes mellitus with other oral complications	ICD10CM	Condition
+diabetes_01_base	E10.641	Type 1 diabetes mellitus with hypoglycemia with coma	ICD10CM	Condition
+diabetes_01_base	E10.649	Type 1 diabetes mellitus with hypoglycemia without coma	ICD10CM	Condition
+diabetes_01_base	E10.65	Type 1 diabetes mellitus with hyperglycemia	ICD10CM	Condition
+diabetes_01_base	E10.69	Type 1 diabetes mellitus with other specified complication	ICD10CM	Condition
+diabetes_01_base	E10.8	Type 1 diabetes mellitus with unspecified complications	ICD10CM	Condition
+diabetes_01_base	E10.9	Type 1 diabetes mellitus without complications	ICD10CM	Condition
+diabetes_01_base	E11.00	Type 2 diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)	ICD10CM	Condition
+diabetes_01_base	E11.01	Type 2 diabetes mellitus with hyperosmolarity with coma	ICD10CM	Condition
+diabetes_01_base	E11.10	Type 2 diabetes mellitus with ketoacidosis without coma	ICD10CM	Condition
+diabetes_01_base	E11.11	Type 2 diabetes mellitus with ketoacidosis with coma	ICD10CM	Condition
+diabetes_01_base	E11.21	Type 2 diabetes mellitus with diabetic nephropathy	ICD10CM	Condition
+diabetes_01_base	E11.22	Type 2 diabetes mellitus with diabetic chronic kidney disease	ICD10CM	Condition
+diabetes_01_base	E11.29	Type 2 diabetes mellitus with other diabetic kidney complication	ICD10CM	Condition
+diabetes_01_base	E11.311	Type 2 diabetes mellitus with unspecified diabetic retinopathy with macular edema	ICD10CM	Condition
+diabetes_01_base	E11.319	Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema	ICD10CM	Condition
+diabetes_01_base	E11.3599	Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.36	Type 2 diabetes mellitus with diabetic cataract	ICD10CM	Condition
+diabetes_01_base	E11.37X1	Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye	ICD10CM	Condition
+diabetes_01_base	E11.37X2	Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye	ICD10CM	Condition
+diabetes_01_base	E11.37X3	Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral	ICD10CM	Condition
+diabetes_01_base	E11.37X9	Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E11.39	Type 2 diabetes mellitus with other diabetic ophthalmic complication	ICD10CM	Condition
+diabetes_01_base	E11.40	Type 2 diabetes mellitus with diabetic neuropathy, unspecified	ICD10CM	Condition
+diabetes_01_base	E11.41	Type 2 diabetes mellitus with diabetic mononeuropathy	ICD10CM	Condition
+diabetes_01_base	E11.42	Type 2 diabetes mellitus with diabetic polyneuropathy	ICD10CM	Condition
+diabetes_01_base	E11.43	Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy	ICD10CM	Condition
+diabetes_01_base	E11.44	Type 2 diabetes mellitus with diabetic amyotrophy	ICD10CM	Condition
+diabetes_01_base	E11.49	Type 2 diabetes mellitus with other diabetic neurological complication	ICD10CM	Condition
+diabetes_01_base	E11.51	Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene	ICD10CM	Condition
+diabetes_01_base	E11.52	Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene	ICD10CM	Condition
+diabetes_01_base	E11.59	Type 2 diabetes mellitus with other circulatory complications	ICD10CM	Condition
+diabetes_01_base	E11.610	Type 2 diabetes mellitus with diabetic neuropathic arthropathy	ICD10CM	Condition
+diabetes_01_base	E11.618	Type 2 diabetes mellitus with other diabetic arthropathy	ICD10CM	Condition
+diabetes_01_base	E11.620	Type 2 diabetes mellitus with diabetic dermatitis	ICD10CM	Condition
+diabetes_01_base	E11.621	Type 2 diabetes mellitus with foot ulcer	ICD10CM	Condition
+diabetes_01_base	E11.622	Type 2 diabetes mellitus with other skin ulcer	ICD10CM	Condition
+diabetes_01_base	E11.628	Type 2 diabetes mellitus with other skin complications	ICD10CM	Condition
+diabetes_01_base	E11.630	Type 2 diabetes mellitus with periodontal disease	ICD10CM	Condition
+diabetes_01_base	E11.638	Type 2 diabetes mellitus with other oral complications	ICD10CM	Condition
+diabetes_01_base	E11.641	Type 2 diabetes mellitus with hypoglycemia with coma	ICD10CM	Condition
+diabetes_01_base	E11.649	Type 2 diabetes mellitus with hypoglycemia without coma	ICD10CM	Condition
+diabetes_01_base	E11.65	Type 2 diabetes mellitus with hyperglycemia	ICD10CM	Condition
+diabetes_01_base	E11.69	Type 2 diabetes mellitus with other specified complication	ICD10CM	Condition
+diabetes_01_base	E11.8	Type 2 diabetes mellitus with unspecified complications	ICD10CM	Condition
+diabetes_01_base	E11.9	Type 2 diabetes mellitus without complications	ICD10CM	Condition
+diabetes_01_base	E13.00	Other specified diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)	ICD10CM	Condition
+diabetes_01_base	E13.01	Other specified diabetes mellitus with hyperosmolarity with coma	ICD10CM	Condition
+diabetes_01_base	E13.10	Other specified diabetes mellitus with ketoacidosis without coma	ICD10CM	Condition
+diabetes_01_base	E13.11	Other specified diabetes mellitus with ketoacidosis with coma	ICD10CM	Condition
+diabetes_01_base	E13.21	Other specified diabetes mellitus with diabetic nephropathy	ICD10CM	Condition
+diabetes_01_base	E13.22	Other specified diabetes mellitus with diabetic chronic kidney disease	ICD10CM	Condition
+diabetes_01_base	E13.29	Other specified diabetes mellitus with other diabetic kidney complication	ICD10CM	Condition
+diabetes_01_base	E13.311	Other specified diabetes mellitus with unspecified diabetic retinopathy with macular edema	ICD10CM	Condition
+diabetes_01_base	E13.319	Other specified diabetes mellitus with unspecified diabetic retinopathy without macular edema	ICD10CM	Condition
+diabetes_01_base	E13.3211	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3212	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3213	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3219	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3291	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye	ICD10CM	Condition
+diabetes_01_base	E13.3292	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye	ICD10CM	Condition
+diabetes_01_base	E13.3293	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral	ICD10CM	Condition
+diabetes_01_base	E13.3299	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye	ICD10CM	Condition
+diabetes_01_base	E13.3311	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye	ICD10CM	Condition

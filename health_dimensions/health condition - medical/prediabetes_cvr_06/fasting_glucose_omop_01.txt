@@ -1,0 +1,16 @@
+Code Set	Concept Code	Concept Name	Concept Id	Vocabulary Id	Domain ID
+fasting_glucose_omop_01	6764-5	Fasting glucose [Presence] in Urine by Test strip	3002574	LOINC	Measurement
+fasting_glucose_omop_01	14770-2	Fasting glucose [Moles/volume] in Capillary blood by
+Glucometer	3017703	LOINC	Measurement
+fasting_glucose_omop_01	14771-0	Fasting glucose [Moles/volume] in Serum or Plasma	3018251	LOINC	Measurement
+fasting_glucose_omop_01	16913-6	Fasting glucose [Presence] in Urine	3025791	LOINC	Measurement
+fasting_glucose_omop_01	41604-0	Fasting glucose [Mass/volume] in Capillary blood by
+Glucometer	3035250	LOINC	Measurement
+fasting_glucose_omop_01	1556-0	Fasting glucose [Mass/volume] in Capillary blood	3036671	LOINC	Measurement
+fasting_glucose_omop_01	1558-6	Fasting glucose [Mass/volume] in Serum or Plasma	3037110	LOINC	Measurement
+fasting_glucose_omop_01	1557-8	Fasting glucose [Mass/volume] in Venous blood	3037187	LOINC	Measurement
+fasting_glucose_omop_01	53114-5	Fasting glucose [Moles/volume] in Urine	3041651	LOINC	Measurement
+fasting_glucose_omop_01	101476-0	Fasting glucose [Moles/volume] in Venous blood	3966401	LOINC	Measurement
+fasting_glucose_omop_01	63382-6	Fasting glucose [Mass/volume] in Urine	40766113	LOINC	Measurement
+fasting_glucose_omop_01	76629-5	Fasting glucose [Moles/volume] in Blood	46235168	LOINC	Measurement
+fasting_glucose_omop_01	77145-1	Fasting glucose [Moles/volume] in Serum, Plasma or Blood	46236950	LOINC	Measurement
