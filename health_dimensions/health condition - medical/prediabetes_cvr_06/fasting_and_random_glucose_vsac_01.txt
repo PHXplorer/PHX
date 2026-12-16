@@ -1,0 +1,6 @@
+Code Set	Concept Code	Concept Name	Concept Id	Vocabulary Id	Domain ID
+fasting_and_random_glucose_vsac_01	1554-5	Glucose [Mass/volume] in Serum or Plasma --12 hours fasting	3002009	LOINC	Measurement
+fasting_and_random_glucose_vsac_01	2345-7	Glucose [Mass/volume] in Serum or Plasma	3004501	LOINC	Measurement
+fasting_and_random_glucose_vsac_01	10450-5	Glucose [Mass/volume] in Serum or Plasma --10 hours fasting	3025211	LOINC	Measurement
+fasting_and_random_glucose_vsac_01	1558-6	Fasting glucose [Mass/volume] in Serum or Plasma	3037110	LOINC	Measurement
+fasting_and_random_glucose_vsac_01	1557-8	Fasting glucose [Mass/volume] in Venous blood	3037187	LOINC	Measurement

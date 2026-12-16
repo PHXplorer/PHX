@@ -1,0 +1,2 @@
+Code Set	Concept Code	Concept Name	Concept Id	Vocabulary Id	Domain ID
+unhtn_eligible_encounters_01	1021880	Urgent Care Facility	42628635	CPT4	Visit

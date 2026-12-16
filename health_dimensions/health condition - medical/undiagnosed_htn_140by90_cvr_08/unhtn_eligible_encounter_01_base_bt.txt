@@ -1,0 +1,11 @@
+﻿unhtn_eligible_encounters_01_base	21	Inpatient Hospital	CMS Place of Service	Procedure
+unhtn_eligible_encounters_01_base	21	Inpatient Hospital	CMS Place of Service	Drug
+unhtn_eligible_encounters_01_base	21	Inpatient Hospital	CMS Place of Service	Procedure
+unhtn_eligible_encounters_01_base	20	Urgent Care Facility	CMS Place of Service	Procedure
+unhtn_eligible_encounters_01_base	20	Urgent Care Facility	CMS Place of Service	Drug
+unhtn_eligible_encounters_01_base	23	Emergency Room - Hospital	CMS Place of Service	Procedure
+unhtn_eligible_encounters_01_base	23	Emergency Room - Hospital	CMS Place of Service	Drug
+unhtn_eligible_encounters_01_base	23	Emergency Room - Hospital	CMS Place of Service	Observation
+unhtn_eligible_encounters_01_base	ER	Emergency Room Visit	Visit	Observation
+unhtn_eligible_encounters_01_base	ER	Emergency Room Visit	Visit	Observation
+unhtn_eligible_encounters_01_base	1021880	Urgent Care Facility	CPT4	Visit

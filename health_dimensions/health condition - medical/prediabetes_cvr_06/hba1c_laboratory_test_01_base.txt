@@ -1,0 +1,6 @@
+code_set	concept_code	concept_name	vocabulary_id	domain_id
+hba1c_laboratory_test_01_base	17855-8	Hemoglobin A1c/Hemoglobin.total in Blood by calculation	LOINC	Measurement
+hba1c_laboratory_test_01_base	17856-6	Hemoglobin A1c/Hemoglobin.total in Blood by HPLC	LOINC	Measurement
+hba1c_laboratory_test_01_base	4548-4	Hemoglobin A1c/Hemoglobin.total in Blood	LOINC	Measurement
+hba1c_laboratory_test_01_base	4549-2	Hemoglobin A1c/Hemoglobin.total in Blood by Electrophoresis	LOINC	Measurement
+hba1c_laboratory_test_01_base	96595-4	Hemoglobin A1c/Hemoglobin.total in DBS	LOINC	Measurement

@@ -1,0 +1,6 @@
+Code Set	Concept Code	Concept Name	Vocabulary Id	Domain ID
+systolic_blood_pressure_01_base	8480-6	Systolic blood pressure	LOINC	Measurement
+systolic_blood_pressure_01_base	271649006	Systolic blood pressure	SNOMED	Measurement
+systolic_blood_pressure_01_base	407554009	Sitting systolic blood pressure	SNOMED	Measurement
+systolic_blood_pressure_01_base	407556006	Lying systolic blood pressure	SNOMED	Measurement
+systolic_blood_pressure_01_base	400974009	Standing systolic blood pressure	SNOMED	Measurement

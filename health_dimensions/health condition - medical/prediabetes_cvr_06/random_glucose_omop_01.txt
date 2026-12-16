@@ -1,0 +1,8 @@
+Code Set	Concept Code	Concept Name	Concept Id	Vocabulary Id	Domain ID
+random_glucose_omop_01	167095005	Plasma random glucose measurement	3425944	Nebraska Lexicon	Measurement
+random_glucose_omop_01	167086002	Serum random glucose measurement	3466216	Nebraska Lexicon	Measurement
+random_glucose_omop_01	167095005	Plasma random glucose measurement	4041724	SNOMED	Measurement
+random_glucose_omop_01	167086002	Serum random glucose measurement	4042759	SNOMED	Measurement
+random_glucose_omop_01	1028881000000105	Serum random glucose level	37394234	SNOMED	Measurement
+random_glucose_omop_01	1031331000000106	Plasma random glucose level	37394387	SNOMED	Measurement
+random_glucose_omop_01	444925004	Random glucose level abnormal	40481539	SNOMED	Measurement

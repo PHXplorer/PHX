@@ -1,0 +1,6 @@
+Code Set	Concept Code	Concept Name	Vocabulary Id	Domain ID
+diastolic_blood_pressure_01_base	8462-4	Diastolic blood pressure	LOINC	Measurement
+diastolic_blood_pressure_01_base	271650006	Diastolic blood pressure	SNOMED	Measurement
+diastolic_blood_pressure_01_base	407557002	Lying diastolic blood pressure	SNOMED	Measurement
+diastolic_blood_pressure_01_base	407555005	Sitting diastolic blood pressure	SNOMED	Measurement
+diastolic_blood_pressure_01_base	400975005	Standing diastolic blood pressure	SNOMED	Measurement
